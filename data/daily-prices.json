@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T19:29:08.664Z",
+  "generatedAt": "2026-12-06T19:29:49.921Z",
   "sourceBaseUrl": "https://nolix.ir",
-  "totalItems": 55,
+  "totalItems": 54,
   "itemsWithDualPrice": 0,
   "items": [
     {
@@ -14,7 +14,7 @@
       ],
       "variationId": 21472,
       "color": "گارانتی سلامت و اصالت کالا، فعال نشده (NotActive)",
-      "priceUnregistered": 69200000,
+      "priceUnregistered": 60900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -29,7 +29,7 @@
       ],
       "variationId": 21470,
       "color": "گارانتی سلامت و اصالت کالا، فعال نشده (NotActive)",
-      "priceUnregistered": 64100000,
+      "priceUnregistered": 55900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -44,22 +44,7 @@
       ],
       "variationId": 21458,
       "color": "Rose Gold",
-      "priceUnregistered": 108800000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 21451,
-      "name": "اپل واچ سری ۱۲ آلومینیوم ۴۲ میلی‌متری ۲۰۲۶",
-      "permalink": "https://nolix.ir/product/%d8%a7%d9%be%d9%84-%d9%88%d8%a7%da%86-%d8%b3%d8%b1%db%8c-%db%b1%db%b2-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%db%b4%db%b2-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1%db%8c/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/10/nlx1024-s12-black-nolix.jpg",
-      "categories": [
-        "ساعت هوشمند"
-      ],
-      "variationId": 21455,
-      "color": "Light Gold",
-      "priceUnregistered": 149500000,
+      "priceUnregistered": 99000000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -74,7 +59,7 @@
       ],
       "variationId": 21454,
       "color": "Dark Bronze",
-      "priceUnregistered": 149500000,
+      "priceUnregistered": 138300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -89,7 +74,7 @@
       ],
       "variationId": 21453,
       "color": "Space Gray",
-      "priceUnregistered": 149500000,
+      "priceUnregistered": 138300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -104,7 +89,7 @@
       ],
       "variationId": 21452,
       "color": "Black",
-      "priceUnregistered": 149500000,
+      "priceUnregistered": 138300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -119,7 +104,7 @@
       ],
       "variationId": 21450,
       "color": "Light Gold",
-      "priceUnregistered": 163100000,
+      "priceUnregistered": 151400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -134,7 +119,7 @@
       ],
       "variationId": 21449,
       "color": "Dark Bronze",
-      "priceUnregistered": 163100000,
+      "priceUnregistered": 151400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -149,7 +134,7 @@
       ],
       "variationId": 21448,
       "color": "Space Gray",
-      "priceUnregistered": 163100000,
+      "priceUnregistered": 151400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -164,7 +149,7 @@
       ],
       "variationId": 21447,
       "color": "Black",
-      "priceUnregistered": 163100000,
+      "priceUnregistered": 151400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -179,7 +164,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 4900000,
+      "priceUnregistered": 4700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -194,7 +179,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 4900000,
+      "priceUnregistered": 4700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -209,7 +194,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 4600000,
+      "priceUnregistered": 4400000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": null
@@ -224,7 +209,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 15100000,
+      "priceUnregistered": 14600000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": null
@@ -239,7 +224,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 6100000,
+      "priceUnregistered": 5900000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": null
@@ -254,7 +239,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 12100000,
+      "priceUnregistered": 11700000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": null
@@ -269,7 +254,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 15800000,
+      "priceUnregistered": 15200000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -284,7 +269,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 69500000,
+      "priceUnregistered": 67000000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -299,7 +284,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 55900000,
+      "priceUnregistered": 53900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -314,7 +299,7 @@
       ],
       "variationId": 20123,
       "color": "Blue",
-      "priceUnregistered": 174900000,
+      "priceUnregistered": 162700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -329,7 +314,7 @@
       ],
       "variationId": 20122,
       "color": "Starlight",
-      "priceUnregistered": 174900000,
+      "priceUnregistered": 162700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -344,7 +329,7 @@
       ],
       "variationId": 20120,
       "color": "Orange",
-      "priceUnregistered": 174900000,
+      "priceUnregistered": 162700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -359,7 +344,7 @@
       ],
       "variationId": 19685,
       "color": "Gold",
-      "priceUnregistered": 220500000,
+      "priceUnregistered": 206700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -374,7 +359,7 @@
       ],
       "variationId": 19682,
       "color": "Slate",
-      "priceUnregistered": 250700000,
+      "priceUnregistered": 235800000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -389,7 +374,7 @@
       ],
       "variationId": 19681,
       "color": "Gold",
-      "priceUnregistered": 250700000,
+      "priceUnregistered": 235800000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -404,7 +389,7 @@
       ],
       "variationId": 19644,
       "color": "Black",
-      "priceUnregistered": 120800000,
+      "priceUnregistered": 116400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -419,7 +404,7 @@
       ],
       "variationId": 19638,
       "color": "White",
-      "priceUnregistered": 39300000,
+      "priceUnregistered": 37900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -434,7 +419,7 @@
       ],
       "variationId": 19637,
       "color": "Black",
-      "priceUnregistered": 39300000,
+      "priceUnregistered": 37900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -449,7 +434,7 @@
       ],
       "variationId": 19526,
       "color": "گارانتی سلامت و اصالت کالا، فعال نشده (NotActive)",
-      "priceUnregistered": 82500000,
+      "priceUnregistered": 73700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -464,7 +449,7 @@
       ],
       "variationId": 19437,
       "color": "Starlight",
-      "priceUnregistered": 96700000,
+      "priceUnregistered": 87300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -479,7 +464,7 @@
       ],
       "variationId": 19436,
       "color": "Midnight",
-      "priceUnregistered": 96700000,
+      "priceUnregistered": 87300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -494,7 +479,7 @@
       ],
       "variationId": 19434,
       "color": "Starlight",
-      "priceUnregistered": 105700000,
+      "priceUnregistered": 96100000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -509,7 +494,7 @@
       ],
       "variationId": 19433,
       "color": "Midnight",
-      "priceUnregistered": 105700000,
+      "priceUnregistered": 96100000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -614,7 +599,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 400000,
+      "priceUnregistered": 300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -629,7 +614,7 @@
       ],
       "variationId": null,
       "color": "—",
-      "priceUnregistered": 6100000,
+      "priceUnregistered": 5900000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -644,7 +629,7 @@
       ],
       "variationId": 19622,
       "color": "White",
-      "priceUnregistered": 148000000,
+      "priceUnregistered": 142600000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -659,7 +644,7 @@
       ],
       "variationId": 19621,
       "color": "White",
-      "priceUnregistered": 126900000,
+      "priceUnregistered": 122300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -674,7 +659,7 @@
       ],
       "variationId": 19620,
       "color": "Black",
-      "priceUnregistered": 126900000,
+      "priceUnregistered": 122300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -689,7 +674,7 @@
       ],
       "variationId": 17529,
       "color": "Black",
-      "priceUnregistered": 148000000,
+      "priceUnregistered": 142600000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -704,7 +689,7 @@
       ],
       "variationId": 19619,
       "color": "White",
-      "priceUnregistered": 117800000,
+      "priceUnregistered": 113500000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -719,7 +704,7 @@
       ],
       "variationId": 17524,
       "color": "Black",
-      "priceUnregistered": 117800000,
+      "priceUnregistered": 113500000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -734,7 +719,7 @@
       ],
       "variationId": 17566,
       "color": "گارانتی سلامت و اصالت کالا + 7 روز مهلت تست",
-      "priceUnregistered": 36300000,
+      "priceUnregistered": 35000000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -749,7 +734,7 @@
       ],
       "variationId": 17562,
       "color": "گارانتی سلامت و اصالت کالا، فعال نشده (NotActive)",
-      "priceUnregistered": 45300000,
+      "priceUnregistered": 43700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -764,7 +749,7 @@
       ],
       "variationId": 17182,
       "color": "گارانتی سلامت و اصالت کالا + 7 روز مهلت تست",
-      "priceUnregistered": 55900000,
+      "priceUnregistered": 48100000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -779,7 +764,7 @@
       ],
       "variationId": 17119,
       "color": "گارانتی سلامت و اصالت کالا + 7 روز مهلت تست",
-      "priceUnregistered": 62900000,
+      "priceUnregistered": 54800000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
