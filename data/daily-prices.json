@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:42:03.659Z",
+  "generatedAt": "2026-12-08T22:34:35.377Z",
   "sourceBaseUrl": "https://nolix.ir",
-  "totalItems": 54,
+  "totalItems": 53,
   "itemsWithDualPrice": 0,
   "items": [
     {
@@ -479,21 +479,6 @@
       ],
       "variationId": 19434,
       "color": "Starlight",
-      "priceUnregistered": 97100000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 19432,
-      "name": "اپل واچ SE 3 آلومینیوم ۴۴ میلی‌متری ۲۰۲۵",
-      "permalink": "https://nolix.ir/product/%d8%a7%d9%be%d9%84-%d9%88%d8%a7%da%86-se-3-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%db%b4%db%b4-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1%db%8c-%db%b2%db%b0%db%b2%db%b5/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/06/apple-watch-se3-midnight-nolix.jpg",
-      "categories": [
-        "ساعت هوشمند"
-      ],
-      "variationId": 19433,
-      "color": "Midnight",
       "priceUnregistered": 97100000,
       "priceRegistered": null,
       "isPhone": false,
