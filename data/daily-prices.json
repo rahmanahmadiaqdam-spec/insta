@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T22:34:35.377Z",
+  "generatedAt": "2026-12-10T01:44:33.529Z",
   "sourceBaseUrl": "https://nolix.ir",
-  "totalItems": 53,
+  "totalItems": 117,
   "itemsWithDualPrice": 0,
   "items": [
     {
@@ -155,6 +155,22 @@
       "registryStatus": null
     },
     {
+      "id": 21410,
+      "name": "آیپد Air M4 ۱۳ اینچ ۱۲۸ گیگابایت Wi-Fi + سلولار آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-air-m4-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%b3%d9%84%d9%88%d9%84%d8%a7%d8%b1-%d8%a2%da%a9/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد Air",
+        "آیپد"
+      ],
+      "variationId": 21412,
+      "color": "آبی",
+      "priceUnregistered": 283800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
       "id": 21240,
       "name": "کابل اپل USB-C به USB-C ۱ متری ۶۰ وات پلمپ اصل | Apple 60W USB-C Charge Cable (1 m)",
       "permalink": "https://nolix.ir/product/apple-60w-usb-c-charge-cable-1m/",
@@ -260,6 +276,22 @@
       "registryStatus": null
     },
     {
+      "id": 20729,
+      "name": "آیپد پرو M5 ۱۳ اینچ ۵۱۲ گیگابایت Wi-Fi + سلولار مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/ipad-pro-m5-13-512-cell/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 20730,
+      "color": "مشکی",
+      "priceUnregistered": 476300000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
       "id": 20649,
       "name": "اپل تی‌وی 4K نسل سوم حافظه ۱۲۸ گیگابایت Wi-Fi + اترنت",
       "permalink": "https://nolix.ir/product/%d8%a7%d9%be%d9%84-%d8%aa%db%8c%d9%88%db%8c-4k-%d9%86%d8%b3%d9%84-%d8%b3%d9%88%d9%85-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi/",
@@ -285,6 +317,134 @@
       "variationId": null,
       "color": "—",
       "priceUnregistered": 54400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20643,
+      "name": "آیپد پرو M5 ۱۳ اینچ ۲ ترابایت Wi-Fi + سلولار مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m5-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%b3%d9%84%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b4%da%a9/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 20645,
+      "color": "نقره‌ای",
+      "priceUnregistered": 538100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20643,
+      "name": "آیپد پرو M5 ۱۳ اینچ ۲ ترابایت Wi-Fi + سلولار مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m5-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%b3%d9%84%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b4%da%a9/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 20644,
+      "color": "مشکی",
+      "priceUnregistered": 538100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20268,
+      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20269,
+      "color": "نقره‌ای",
+      "priceUnregistered": 605400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20263,
+      "name": "آیپد مینی ۷ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%85%db%8c%d9%86%db%8c-%db%b7-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b4/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/ipad-mini7-gray-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد مینی"
+      ],
+      "variationId": 20266,
+      "color": "آبی",
+      "priceUnregistered": 179400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20263,
+      "name": "آیپد مینی ۷ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%85%db%8c%d9%86%db%8c-%db%b7-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b4/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/ipad-mini7-gray-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد مینی"
+      ],
+      "variationId": 20265,
+      "color": "استارلایت",
+      "priceUnregistered": 179400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20263,
+      "name": "آیپد مینی ۷ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%85%db%8c%d9%86%db%8c-%db%b7-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b4/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/ipad-mini7-gray-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد مینی"
+      ],
+      "variationId": 20264,
+      "color": "خاکستری",
+      "priceUnregistered": 179400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20258,
+      "name": "آیپد مینی ۷ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%85%db%8c%d9%86%db%8c-%db%b7-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b4/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/ipad-mini7-gray-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد مینی"
+      ],
+      "variationId": 20261,
+      "color": "آبی",
+      "priceUnregistered": 167600000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20258,
+      "name": "آیپد مینی ۷ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%85%db%8c%d9%86%db%8c-%db%b7-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b4/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/ipad-mini7-gray-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد مینی"
+      ],
+      "variationId": 20259,
+      "color": "خاکستری",
+      "priceUnregistered": 167600000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -330,6 +490,598 @@
       "variationId": 20120,
       "color": "Orange",
       "priceUnregistered": 164400000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20117,
+      "name": "مک بوک پرو ۱۶ اینچ M5 Pro رم ۴۸ حافظه ۱ ترابایت دست دوم ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-pro-%d8%b1%d9%85-%db%b4%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20118,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 1255100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 20108,
+      "name": "مک مینی M4 رم ۱۶ حافظه ۲۵۶ گیگابایت دست دوم ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d9%85%db%8c%d9%86%db%8c-m4-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-%d8%a2%da%a9%d8%a8%d9%86%d8%af/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/macmini-1-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک مینی"
+      ],
+      "variationId": 20109,
+      "color": "نقره‌ای",
+      "priceUnregistered": 232000000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19775,
+      "name": "آیمک ۲۴ اینچ M3 رم ۸ حافظه ۲۵۶ گیگابایت (دو پورت) سبز آکبند ۲۰۲۳",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%85%da%a9-%db%b2%db%b4-%d8%a7%db%8c%d9%86%da%86-m3-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-%d8%af%d9%88/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/imac-green-nolix.jpg",
+      "categories": [
+        "آیمک",
+        "مک"
+      ],
+      "variationId": 19776,
+      "color": "سبز",
+      "priceUnregistered": 287900000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19773,
+      "name": "مک بوک پرو ۱۶ اینچ M5 Max (گرافیک ۴۰ هسته) رم ۴۸ حافظه ۲ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-max-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%db%b4%db%b0-%d9%87%d8%b3%d8%aa%d9%87-%d8%b1%d9%85-%db%b4%db%b8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20257,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 1578500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19773,
+      "name": "مک بوک پرو ۱۶ اینچ M5 Max (گرافیک ۴۰ هسته) رم ۴۸ حافظه ۲ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-max-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%db%b4%db%b0-%d9%87%d8%b3%d8%aa%d9%87-%d8%b1%d9%85-%db%b4%db%b8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 19774,
+      "color": "نقره‌ای",
+      "priceUnregistered": 1381600000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19771,
+      "name": "مک بوک پرو ۱۶ اینچ M5 Max رم ۳۶ حافظه ۲ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-max-%d8%b1%d9%85-%db%b3%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20256,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 1411000000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19771,
+      "name": "مک بوک پرو ۱۶ اینچ M5 Max رم ۳۶ حافظه ۲ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-max-%d8%b1%d9%85-%db%b3%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 19772,
+      "color": "نقره‌ای",
+      "priceUnregistered": 1411000000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19769,
+      "name": "مک بوک پرو ۱۴ اینچ M5 Max رم ۳۶ حافظه ۲ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-max-%d8%b1%d9%85-%db%b3%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-silver-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20349,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 1322800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19762,
+      "name": "مک بوک پرو ۱۴ اینچ M5 Pro رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-pro-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20255,
+      "color": "نقره‌ای",
+      "priceUnregistered": 911200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19760,
+      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۳۲ حافظه ۱ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b3%db%b2-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 20351,
+      "color": "نقره‌ای",
+      "priceUnregistered": 758300000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19757,
+      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 19759,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 664200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19757,
+      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 19758,
+      "color": "نقره‌ای",
+      "priceUnregistered": 664200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19755,
+      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک پرو"
+      ],
+      "variationId": 19756,
+      "color": "اسپیس بلک",
+      "priceUnregistered": 546600000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19752,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-citrus-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 20254,
+      "color": "نقره‌ای",
+      "priceUnregistered": 270500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19752,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-citrus-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 20253,
+      "color": "بلاش",
+      "priceUnregistered": 276100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19747,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۲۵۶ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-indigo-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 19750,
+      "color": "ایندیگو",
+      "priceUnregistered": 241100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19747,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۲۵۶ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-indigo-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 19749,
+      "color": "سیترس",
+      "priceUnregistered": 241100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19747,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۲۵۶ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-indigo-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 19748,
+      "color": "بلاش",
+      "priceUnregistered": 246700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19742,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19746,
+      "color": "استارلایت",
+      "priceUnregistered": 587800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19742,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19745,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 617200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19737,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19741,
+      "color": "استارلایت",
+      "priceUnregistered": 549500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19737,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19740,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 549500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19737,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19739,
+      "color": "نقره‌ای",
+      "priceUnregistered": 549500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19737,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19738,
+      "color": "میدنایت",
+      "priceUnregistered": 549500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19734,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-skyblue-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 20251,
+      "color": "میدنایت",
+      "priceUnregistered": 440800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19734,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-skyblue-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19736,
+      "color": "استارلایت",
+      "priceUnregistered": 440800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19734,
+      "name": "مک بوک ایر ۱۵.۳ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b5-%db%b3-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-skyblue-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19735,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 440800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19723,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19727,
+      "color": "استارلایت",
+      "priceUnregistered": 532200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19723,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19726,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 532200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19723,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19724,
+      "color": "میدنایت",
+      "priceUnregistered": 532200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19718,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19722,
+      "color": "استارلایت",
+      "priceUnregistered": 493700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19718,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19721,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 490700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19718,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۱ ترابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19719,
+      "color": "میدنایت",
+      "priceUnregistered": 493700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19717,
+      "color": "استارلایت",
+      "priceUnregistered": 386700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19716,
+      "color": "آبی آسمانی",
+      "priceUnregistered": 402500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19715,
+      "color": "نقره‌ای",
+      "priceUnregistered": 385200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19714,
+      "color": "میدنایت",
+      "priceUnregistered": 386700000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -440,16 +1192,273 @@
       "registryStatus": null
     },
     {
-      "id": 19435,
-      "name": "اپل واچ SE 3 آلومینیوم ۴۰ میلی‌متری ۲۰۲۵",
-      "permalink": "https://nolix.ir/product/%d8%a7%d9%be%d9%84-%d9%88%d8%a7%da%86-se-3-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%db%b4%db%b0-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1%db%8c-%db%b2%db%b0%db%b2%db%b5/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/06/apple-watch-se3-midnight-nolix.jpg",
+      "id": 19506,
+      "name": "آیپد Air M4 ۱۳ اینچ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m3-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
       "categories": [
-        "ساعت هوشمند"
+        "آیپد",
+        "آیپد Air"
       ],
-      "variationId": 19437,
-      "color": "Starlight",
-      "priceUnregistered": 88200000,
+      "variationId": 19617,
+      "color": "آبی",
+      "priceUnregistered": 313200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19506,
+      "name": "آیپد Air M4 ۱۳ اینچ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m3-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19507,
+      "color": "خاکستری",
+      "priceUnregistered": 313200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19498,
+      "name": "آیپد Air M4 ۱۱ اینچ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19501,
+      "color": "آبی",
+      "priceUnregistered": 261700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19498,
+      "name": "آیپد Air M4 ۱۱ اینچ ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19499,
+      "color": "خاکستری",
+      "priceUnregistered": 261700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19493,
+      "name": "آیپد Air M4 ۱۱ اینچ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19497,
+      "color": "بنفش",
+      "priceUnregistered": 227900000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19493,
+      "name": "آیپد Air M4 ۱۱ اینچ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19496,
+      "color": "آبی",
+      "priceUnregistered": 227900000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19493,
+      "name": "آیپد Air M4 ۱۱ اینچ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19495,
+      "color": "استارلایت",
+      "priceUnregistered": 227900000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19493,
+      "name": "آیپد Air M4 ۱۱ اینچ ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d8%a7%db%8c%d8%b1-m4-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-air-gray-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد Air"
+      ],
+      "variationId": 19494,
+      "color": "خاکستری",
+      "priceUnregistered": 227900000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19488,
+      "name": "آیپد ۱۱ (A16) ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%db%b1%db%b1-a16-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b5/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-a16-blue-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد معمولی"
+      ],
+      "variationId": 19490,
+      "color": "نقره‌ای",
+      "priceUnregistered": 183800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19488,
+      "name": "آیپد ۱۱ (A16) ۲۵۶ گیگابایت Wi-Fi آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%db%b1%db%b1-a16-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b5/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-a16-blue-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد معمولی"
+      ],
+      "variationId": 19489,
+      "color": "آبی",
+      "priceUnregistered": 183800000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19483,
+      "name": "آیپد ۱۱ (A16) ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%db%b1%db%b1-a16-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b5/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-a16-blue-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد معمولی"
+      ],
+      "variationId": 19487,
+      "color": "صورتی",
+      "priceUnregistered": 144100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19483,
+      "name": "آیپد ۱۱ (A16) ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%db%b1%db%b1-a16-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b5/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-a16-blue-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد معمولی"
+      ],
+      "variationId": 19485,
+      "color": "نقره‌ای",
+      "priceUnregistered": 144100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19483,
+      "name": "آیپد ۱۱ (A16) ۱۲۸ گیگابایت Wi-Fi آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%db%b1%db%b1-a16-%db%b1%db%b2%db%b8-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%db%b2%db%b0%db%b2%db%b5/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-a16-blue-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد معمولی"
+      ],
+      "variationId": 19484,
+      "color": "آبی",
+      "priceUnregistered": 144100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19474,
+      "name": "آیپد پرو M4 ۱۳ اینچ ۵۱۲ گیگابایت Wi-Fi + سلولار آکبند ۲۰۲۴",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m4-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%b3%d9%84%d9%88%d9%84%d8%a7%d8%b1/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 19475,
+      "color": "مشکی",
+      "priceUnregistered": 361700000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19467,
+      "name": "آیپد پرو M5 ۱۳ اینچ ۲۵۶ گیگابایت Wi-Fi + سلولار مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m5-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d8%b3%d9%84%d9%88%d9%84%d8%a7%d8%b1/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 19468,
+      "color": "مشکی",
+      "priceUnregistered": 417500000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19465,
+      "name": "آیپد پرو M5 ۱۳ اینچ ۲۵۶ گیگابایت Wi-Fi مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m5-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d9%85%d8%b4%da%a9%db%8c-%d8%a2%da%a9/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 19466,
+      "color": "مشکی",
+      "priceUnregistered": 414600000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19460,
+      "name": "آیپد پرو M5 ۱۱ اینچ ۲۵۶ گیگابایت Wi-Fi مشکی آکبند ۲۰۲۵",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%be%d8%af-%d9%be%d8%b1%d9%88-m5-%db%b1%db%b1-%d8%a7%db%8c%d9%86%da%86-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-wi-fi-%d9%85%d8%b4%da%a9%db%8c-%d8%a2%da%a9/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/06/ipad-pro-black-front-nolix.jpg",
+      "categories": [
+        "آیپد",
+        "آیپد پرو"
+      ],
+      "variationId": 19461,
+      "color": "مشکی",
+      "priceUnregistered": 357300000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -462,8 +1471,8 @@
       "categories": [
         "ساعت هوشمند"
       ],
-      "variationId": 19436,
-      "color": "Midnight",
+      "variationId": 19437,
+      "color": "Starlight",
       "priceUnregistered": 88200000,
       "priceRegistered": null,
       "isPhone": false,
@@ -569,7 +1578,7 @@
       ],
       "variationId": 18453,
       "color": "White",
-      "priceUnregistered": 188100000,
+      "priceUnregistered": 288100000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -753,6 +1762,24 @@
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
+    },
+    {
+      "id": 16271,
+      "name": "آیفون 13 پرومکس دست دوم دو سیم کارت حافظه 256 گیگابایت کارتن اصلی پارت نامبر سنگاپور ZAA رجیستر شده",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-13-%d9%be%d8%b1%d9%88-%d9%85%da%a9%d8%b3-256-%da%af%db%8c%da%af-%d8%af%d9%88-%d8%b3%db%8c%d9%85-za/",
+      "image": "https://nolix.ir/wp-content/uploads/2021/12/1-iphone-13-pro-max-graphite-nolix.jpg",
+      "categories": [
+        "آیفون 13",
+        "آیفون 13 پرو مکس",
+        "آیفون 13 پرو مکس 256 گیگابایت",
+        "آیفون استوک (کارکرده و دست دوم)"
+      ],
+      "variationId": 16275,
+      "color": "Sierra Blue",
+      "priceUnregistered": 215600000,
+      "priceRegistered": null,
+      "isPhone": true,
+      "registryStatus": "رجیستر شده"
     },
     {
       "id": 3103,
