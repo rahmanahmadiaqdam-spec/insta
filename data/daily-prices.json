@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T16:21:13.725Z",
+  "generatedAt": "2026-12-21T20:26:52.808Z",
   "sourceBaseUrl": "https://nolix.ir",
-  "totalItems": 128,
+  "totalItems": 113,
   "itemsWithDualPrice": 0,
   "items": [
     {
@@ -217,23 +217,6 @@
       "registryStatus": null
     },
     {
-      "id": 21314,
-      "name": "آیفون 17 نرمال نات اکتیو تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر AFA رجیستر شده",
-      "permalink": "https://nolix.ir/product/17-not-1se-afa-256-reg/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 21317,
-      "color": "Mist Blue",
-      "priceUnregistered": 403700000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
       "id": 21240,
       "name": "کابل اپل USB-C به USB-C ۱ متری ۶۰ وات پلمپ اصل | Apple 60W USB-C Charge Cable (1 m)",
       "permalink": "https://nolix.ir/product/apple-60w-usb-c-charge-cable-1m/",
@@ -339,40 +322,6 @@
       "registryStatus": null
     },
     {
-      "id": 21006,
-      "name": "آیفون 17 ایر نات اکتیو eSIM حافظه 256 گیگابایت پارت نامبر ژاپن رجیستر شده",
-      "permalink": "https://nolix.ir/product/17air-not-es-ja-256-reg/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/iphone-air-spaceblack-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 ایر",
-        "آیفون 17 eSIM"
-      ],
-      "variationId": 21010,
-      "color": "Sky Blue",
-      "priceUnregistered": 443400000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 21006,
-      "name": "آیفون 17 ایر نات اکتیو eSIM حافظه 256 گیگابایت پارت نامبر ژاپن رجیستر شده",
-      "permalink": "https://nolix.ir/product/17air-not-es-ja-256-reg/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/iphone-air-spaceblack-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 ایر",
-        "آیفون 17 eSIM"
-      ],
-      "variationId": 21007,
-      "color": "Space Black",
-      "priceUnregistered": 443400000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
       "id": 20898,
       "name": "اپل واچ اولترا ۳ تیتانیوم طبیعی ۴۹ میلی‌متری بند اوشن آبی انکر ۲۰۲۵",
       "permalink": "https://nolix.ir/product/%d8%a7%d9%be%d9%84-%d9%88%d8%a7%da%86-%d8%a7%d9%88%d9%84%d8%aa%d8%b1%d8%a7-%db%b3-%d8%b7%d8%a8%db%8c%d8%b9%db%8c-%d8%a8%d9%86%d8%af-%d8%a7%d9%88%d8%b4%d9%86-%d8%a2%d8%a8%db%8c-%d8%a7%d9%86%da%a9%d8%b1/",
@@ -416,40 +365,6 @@
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
-    },
-    {
-      "id": 20271,
-      "name": "آیفون 17 پرو نات اکتیو تک سیم کارت + eSIM حافظه 1 ترابایت پارت نامبر کره KH/A رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%be%d8%b1%d9%88-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-1/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone-17-pro-deep-blue-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 پرو",
-        "آیفون 17 پرو 1 ترابایت"
-      ],
-      "variationId": 20274,
-      "color": "Silver",
-      "priceUnregistered": 639100000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 20271,
-      "name": "آیفون 17 پرو نات اکتیو تک سیم کارت + eSIM حافظه 1 ترابایت پارت نامبر کره KH/A رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%be%d8%b1%d9%88-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-1/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone-17-pro-deep-blue-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 پرو",
-        "آیفون 17 پرو 1 ترابایت"
-      ],
-      "variationId": 20273,
-      "color": "Deep Blue",
-      "priceUnregistered": 639100000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
     },
     {
       "id": 20268,
@@ -572,7 +487,7 @@
       ],
       "variationId": 20118,
       "color": "اسپیس بلک",
-      "priceUnregistered": 997900000,
+      "priceUnregistered": 1146600000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -592,125 +507,6 @@
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
-    },
-    {
-      "id": 19997,
-      "name": "آیفون 17 نرمال اکتیو شده تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر هند HNA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%b4%d8%af%d9%87-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81-2/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 20002,
-      "color": "White",
-      "priceUnregistered": 389900000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19997,
-      "name": "آیفون 17 نرمال اکتیو شده تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر هند HNA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%b4%d8%af%d9%87-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81-2/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 20001,
-      "color": "Sage",
-      "priceUnregistered": 389900000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19997,
-      "name": "آیفون 17 نرمال اکتیو شده تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر هند HNA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%b4%d8%af%d9%87-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81-2/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 20000,
-      "color": "Mist Blue",
-      "priceUnregistered": 389900000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19912,
-      "name": "آیفون 17 نرمال نات اکتیو دو سیم کارت حافظه 256 گیگابایت پارت نامبر CHA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%ad%d8%a7%d9%81%d8%b8/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 19917,
-      "color": "White",
-      "priceUnregistered": 410900000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19912,
-      "name": "آیفون 17 نرمال نات اکتیو دو سیم کارت حافظه 256 گیگابایت پارت نامبر CHA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%ad%d8%a7%d9%81%d8%b8/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 19914,
-      "color": "Lavender",
-      "priceUnregistered": 407500000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19906,
-      "name": "آیفون 17 نرمال نات اکتیو تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر هند HNA رجیستر شده",
-      "permalink": "https://nolix.ir/product/17-not-hna-256-2/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone17-white-nolix-1.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 نرمال",
-        "آیفون 17 نرمال 256 گیگابایت"
-      ],
-      "variationId": 19910,
-      "color": "Sage",
-      "priceUnregistered": 403700000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
-      "id": 19840,
-      "name": "آیفون 17 پرو مکس نات اکتیو تک سیم کارت + eSIM حافظه 1 ترابایت پارت نامبر ZAA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%be%d8%b1%d9%88-%d9%85%da%a9%d8%b3-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7-3/",
-      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone-17-pro-cosmic-orange-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17 پرو مکس",
-        "آیفون 17 پرو مکس 1 ترابایت"
-      ],
-      "variationId": 19841,
-      "color": "Cosmic Orange",
-      "priceUnregistered": 678100000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
     },
     {
       "id": 19777,
@@ -841,38 +637,6 @@
       "registryStatus": null
     },
     {
-      "id": 19757,
-      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۵",
-      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
-      "categories": [
-        "مک",
-        "مک بوک پرو"
-      ],
-      "variationId": 19759,
-      "color": "اسپیس بلک",
-      "priceUnregistered": 629000000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 19757,
-      "name": "مک بوک پرو ۱۴ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۵",
-      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c%d8%aa/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/mbp14-spaceblack-nolix.jpg",
-      "categories": [
-        "مک",
-        "مک بوک پرو"
-      ],
-      "variationId": 19758,
-      "color": "نقره‌ای",
-      "priceUnregistered": 629000000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
       "id": 19755,
       "name": "مک بوک پرو ۱۴ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۵",
       "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%be%d8%b1%d9%88-%db%b1%db%b4-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8/",
@@ -915,7 +679,23 @@
       ],
       "variationId": 20253,
       "color": "بلاش",
-      "priceUnregistered": 268600000,
+      "priceUnregistered": 263200000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19752,
+      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7%d8%a8/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-citrus-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک نئو"
+      ],
+      "variationId": 19753,
+      "color": "سیترس",
+      "priceUnregistered": 257200000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -948,22 +728,6 @@
       "variationId": 19749,
       "color": "سیترس",
       "priceUnregistered": 228600000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 19747,
-      "name": "مک بوک نئو ۱۳ اینچ A18 Pro رم ۸ حافظه ۲۵۶ گیگابایت آکبند ۲۰۲۶",
-      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d9%86%d8%a6%d9%88-%db%b1%db%b3-%d8%a7%db%8c%d9%86%da%86-a18-pro-%d8%b1%d9%85-%db%b8-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b2%db%b5%db%b6-%da%af%db%8c%da%af%d8%a7%d8%a8/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/neo13-indigo-nolix.jpg",
-      "categories": [
-        "مک",
-        "مک بوک نئو"
-      ],
-      "variationId": 19748,
-      "color": "بلاش",
-      "priceUnregistered": 234600000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -1121,22 +885,6 @@
         "مک",
         "مک بوک ایر"
       ],
-      "variationId": 19727,
-      "color": "استارلایت",
-      "priceUnregistered": 517700000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 19723,
-      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۲۴ حافظه ۱ ترابایت آکبند ۲۰۲۶",
-      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b2%db%b4-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b1-%d8%aa%d8%b1%d8%a7%d8%a8%d8%a7%db%8c/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
-      "categories": [
-        "مک",
-        "مک بوک ایر"
-      ],
       "variationId": 19726,
       "color": "آبی آسمانی",
       "priceUnregistered": 517700000,
@@ -1217,6 +965,22 @@
         "مک",
         "مک بوک ایر"
       ],
+      "variationId": 19717,
+      "color": "استارلایت",
+      "priceUnregistered": 376100000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
       "variationId": 19716,
       "color": "آبی آسمانی",
       "priceUnregistered": 360400000,
@@ -1236,6 +1000,22 @@
       "variationId": 19715,
       "color": "نقره‌ای",
       "priceUnregistered": 363000000,
+      "priceRegistered": null,
+      "isPhone": false,
+      "registryStatus": null
+    },
+    {
+      "id": 19713,
+      "name": "مک بوک ایر ۱۳.۶ اینچ M5 رم ۱۶ حافظه ۵۱۲ گیگابایت آکبند ۲۰۲۶",
+      "permalink": "https://nolix.ir/product/%d9%85%da%a9-%d8%a8%d9%88%da%a9-%d8%a7%db%8c%d8%b1-%db%b1%db%b3-%db%b6-%d8%a7%db%8c%d9%86%da%86-m5-%d8%b1%d9%85-%db%b1%db%b6-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-%db%b5%db%b1%db%b2-%da%af%db%8c%da%af%d8%a7/",
+      "image": "https://nolix.ir/wp-content/uploads/2026/07/mba13-midnight-nolix.jpg",
+      "categories": [
+        "مک",
+        "مک بوک ایر"
+      ],
+      "variationId": 19714,
+      "color": "میدنایت",
+      "priceUnregistered": 365800000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -1666,22 +1446,6 @@
       "registryStatus": null
     },
     {
-      "id": 19254,
-      "name": "آیفون 17e نات اکتیو تک سیم کارت + eSIM حافظه 256 گیگابایت پارت نامبر هند HNA رجیستر شده",
-      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17e-%d9%86%d8%a7%d8%aa-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-256-%da%af%db%8c/",
-      "image": "https://nolix.ir/wp-content/uploads/2026/06/iphone-17e-black-nolix.jpg",
-      "categories": [
-        "آیفون 17",
-        "آیفون 17e"
-      ],
-      "variationId": 19257,
-      "color": "Soft Pink",
-      "priceUnregistered": 342400000,
-      "priceRegistered": null,
-      "isPhone": true,
-      "registryStatus": "رجیستر شده"
-    },
-    {
       "id": 18452,
       "name": "آیفون 16 نرمال دست دوم حافظه 128 گیگابایت کارتن اصلی دو سیم کارت پارت نامبر چین CHA رجیستر شده",
       "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-16-%d9%86%d8%b1%d9%85%d8%a7%d9%84-%d8%af%d8%b3%d8%aa-%d8%af%d9%88%d9%85-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-128-%da%af%db%8c%da%af/",
@@ -1782,21 +1546,6 @@
       "variationId": null,
       "color": "—",
       "priceUnregistered": 300000,
-      "priceRegistered": null,
-      "isPhone": false,
-      "registryStatus": null
-    },
-    {
-      "id": 17393,
-      "name": "Sold Individually -- YITH WooCommerce Product Addons",
-      "permalink": "https://nolix.ir/product/yith_wapo_sold_individually_product/",
-      "image": null,
-      "categories": [
-        "دیجیتال"
-      ],
-      "variationId": null,
-      "color": "—",
-      "priceUnregistered": null,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
