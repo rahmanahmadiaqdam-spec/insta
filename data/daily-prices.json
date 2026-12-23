@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T18:13:09.189Z",
+  "generatedAt": "2026-12-23T18:07:52.310Z",
   "sourceBaseUrl": "https://nolix.ir",
-  "totalItems": 141,
+  "totalItems": 142,
   "itemsWithDualPrice": 0,
   "items": [
     {
@@ -465,7 +465,7 @@
       ],
       "variationId": 20880,
       "color": "Natural Titanium",
-      "priceUnregistered": 205900000,
+      "priceUnregistered": 162400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -483,7 +483,7 @@
       ],
       "variationId": 20711,
       "color": "Deep Blue",
-      "priceUnregistered": 625800000,
+      "priceUnregistered": 628700000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -501,7 +501,7 @@
       ],
       "variationId": 20710,
       "color": "Cosmic Orange",
-      "priceUnregistered": 622900000,
+      "priceUnregistered": 628700000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -546,7 +546,7 @@
       ],
       "variationId": 20285,
       "color": "Black Titanium",
-      "priceUnregistered": 188500000,
+      "priceUnregistered": 162400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -561,7 +561,7 @@
       ],
       "variationId": 20283,
       "color": "Black Titanium",
-      "priceUnregistered": 190000000,
+      "priceUnregistered": 162400000,
       "priceRegistered": null,
       "isPhone": false,
       "registryStatus": null
@@ -755,7 +755,7 @@
       ],
       "variationId": 20002,
       "color": "White",
-      "priceUnregistered": 376400000,
+      "priceUnregistered": 374900000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -772,7 +772,7 @@
       ],
       "variationId": 20001,
       "color": "Sage",
-      "priceUnregistered": 376400000,
+      "priceUnregistered": 374900000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -789,7 +789,7 @@
       ],
       "variationId": 20000,
       "color": "Mist Blue",
-      "priceUnregistered": 376400000,
+      "priceUnregistered": 374900000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
@@ -936,6 +936,23 @@
       "registryStatus": "رجیستر شده"
     },
     {
+      "id": 19868,
+      "name": "آیفون 17 پرو اکتیو شده تک سیم کارت + eSIM حافظه 1 ترابایت پارت نامبر ZAA رجیستر شده",
+      "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%be%d8%b1%d9%88-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%b4%d8%af%d9%87-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-1/",
+      "image": "https://nolix.ir/wp-content/uploads/2025/09/iphone-17-pro-cosmic-orange-nolix.jpg",
+      "categories": [
+        "آیفون 17",
+        "آیفون 17 پرو",
+        "آیفون 17 پرو 1 ترابایت"
+      ],
+      "variationId": 19869,
+      "color": "Cosmic Orange",
+      "priceUnregistered": 611800000,
+      "priceRegistered": null,
+      "isPhone": true,
+      "registryStatus": "رجیستر شده"
+    },
+    {
       "id": 19864,
       "name": "آیفون 17 پرو اکتیو شده تک سیم کارت + eSIM حافظه 512 گیگابایت پارت نامبر ZAA رجیستر شده",
       "permalink": "https://nolix.ir/product/%d8%a2%db%8c%d9%81%d9%88%d9%86-17-%d9%be%d8%b1%d9%88-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%b4%d8%af%d9%87-%d8%aa%da%a9-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-esim-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-51/",
@@ -981,7 +998,7 @@
       ],
       "variationId": 19833,
       "color": "Cosmic Orange",
-      "priceUnregistered": 607000000,
+      "priceUnregistered": 601200000,
       "priceRegistered": null,
       "isPhone": true,
       "registryStatus": "رجیستر شده"
